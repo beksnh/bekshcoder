@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Сервис BMW | Автосалон</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px 5px;
+      padding: 12px 24px;
+      background-color: #007aff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #005bb5;
+    }
+
+    form {
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .submit-btn {
+      margin-top: 20px;
+      background-color: #f1c40f;
+      color: #000;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .submit-btn:hover {
+      background-color: #d4ac0d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Сервис BMW</h1>
+    <p>Официальный автосалон. Качество. Надёжность. Комфорт.</p>
+  </header>
+
+  <div class="container">
+    <h2>Записаться на сервис</h2>
+    <form>
+      <label for="name">Ваше имя:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Телефон:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="model">Модель BMW:</label>
+      <input type="text" id="model" name="model" required>
+
+      <label for="service">Тип сервиса:</label>
+      <select id="service" name="service">
+        <option value="diagnostics">Диагностика</option>
+        <option value="oil">Замена масла</option>
+        <option value="brakes">Тормозная система</option>
+        <option value="tires">Шиномонтаж</option>
+        <option value="other">Другое</option>
+      </select>
+
+      <label for="message">Комментарий:</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit" class="submit-btn">Отправить заявку</button>
+    </form>
+
+    <h2>Другие сервисы</h2>
+    <a href="#diagnostics" class="btn">🔍 Диагностика</a>
+    <a href="#repair" class="btn">🔧 Ремонт</a>
+    <a href="#cleaning" class="btn">🧼 Химчистка</a>
+    <a href="#tuning" class="btn">🚗 Тюнинг</a>
+  </div>
+
+</body>
+</html>

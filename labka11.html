@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>11 Лабка</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header, nav, main, footer {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background-color:  orange;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+        }
+
+        main {
+            background-color: #fff;
+            flex: 1;
+        }
+
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+        }
+
+     
+        @media (min-width: 768px) {
+            nav {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            nav a {
+                margin: 0 15px;
+            }
+        }
+
+       
+        @media (min-width: 1200px) {
+            body {
+                display: grid;
+                grid-template-columns: 250px 1fr; 
+                grid-template-rows: auto 1fr auto; 
+                grid-template-areas:
+                    "header header"
+                    "nav main"
+                    "footer footer";
+                min-height: 100vh;
+                gap: 10px;
+            }
+
+            header {
+                grid-area: header;
+            }
+
+            nav {
+                grid-area: nav;
+                flex-direction: column; 
+                align-items: flex-start;
+                height: 100%;
+            }
+
+            main {
+                grid-area: main;
+                padding: 30px;
+            }
+
+            footer {
+                grid-area: footer;
+                align-self: end; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Сайттың Жаңалықтары</h1>
+        <p>Жаңалықтармен бірге бол!</p>
+    </header>
+
+    <nav>
+        <a href="srs1.html">Басты бет</a>
+        <a href="profile.html">Біз туралы</a>
+        <a href="bmwservic.html">Байланыс</a>
+    </nav>
+
+    <main>
+        <h2>Негізгі бөлім</h2>
+        <p>Мұнда сайттың негізгі жаңалықтары мен мақалалар көрсетіледі.</p>
+    </main>
+
+    <footer>
+        <p>© 2025 BEKSH COMPANY. Барлық құқықтар қорғалған.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Запчасти BMW | Автосалон</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #333;
+      margin-top: 40px;
+    }
+
+    .parts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .part-card {
+      background-color: #f1f1f1;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .part-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      background-color: #ddd; 
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #007aff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #005bb5;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Запчасти BMW</h1>
+    <p>Оригинальные комплектующие и аксессуары для вашего автомобиля</p>
+  </header>
+
+  <div class="container">
+    <h2>Популярные запчасти</h2>
+    <div class="parts-grid">
+      <div class="part-card">
+        <img src="https://png.klev.club/uploads/posts/2024-05/png-klev-club-whkv-p-filtr-maslyanii-png-18.png" alt="Фото запчасти 1">
+        <h3>Фильтр масляный</h3>
+        <p>Подходит для моделей BMW X5, X6, 5 серии</p>
+        <a href="zapzakaz.html" class="btn">Заказать</a>
+      </div>
+      <div class="part-card">
+        <img src="https://png.klev.club/uploads/posts/2024-05/png-klev-club-sv9z-p-tormoznie-kolodki-png-26.png" alt="Фото запчасти 2">
+        <h3>Тормозные колодки</h3>
+        <p>Оригинальные колодки для безопасного торможения</p>
+        <a href="zapzakaz.html" class="btn">Заказать</a>
+      </div>
+      <div class="part-card">
+        <img src="https://digital-assets.tecalliance.services/images/400/78636e495311c05dce9f7ffa40333d5dc2ca8b44.png" alt="Фото запчасти 3">
+        <h3>Аккумулятор BMW</h3>
+        <p>Надёжный запуск в любую погоду</p>
+        <a href="zapzakaz.html" class="btn">Заказать</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AUTOSALON BMW</title>
+  <style>
+    body {
+      background-image: url("https://pibig.info/uploads/posts/2022-08/1659402419_1-pibig-info-p-chernii-fon-v-krapinku-krasivo-1.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: Arial, sans-serif;
+    }
+
+
+.main-photo img {
+  width: 80%;
+  max-width: 1200px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    header h1 {
+      color: white;
+      margin: 0;
+    }
+
+    hr {
+      border: 1px solid yellow;
+      width: 90%;
+    }
+
+    .cars {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 30px;
+    }
+
+    .car {
+      text-align: center;
+      width: 350px;
+      transition: transform 0.3s;
+    }
+
+    .car:hover {
+      transform: scale(1.05);
+    }
+
+    .car h1 {
+      color: white;
+      font-size: 20px;
+    }
+
+    .car img {
+      width: 100%;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    footer {
+  background: linear-gradient(180deg, #000, #111);
+  color: white;
+  padding: 40px 20px 10px;
+  border-top: 2px solid yellow;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  text-align: left;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-about, .footer-links, .footer-contact {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-about h3 {
+  color: yellow;
+  margin-bottom: 10px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: yellow;
+  margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-contact a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #00bfff;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+}
+
+.socials {
+  margin-top: 10px;
+}
+
+.socials a {
+  display: inline-block;
+  margin-right: 10px;
+  color: yellow;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #00bfff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+</style>
+
+  
+</head>
+
+<body>
+  <header>
+    <img src="https://free-png.ru/wp-content/uploads/2021/07/free-png.ru-11.png" alt="BMW" width="150" style="border-radius:10px;">
+    <h1>Welcome BMW</h1>Ё
+    <h1 style="color:black">Welcome BMWWWW</h1>
+    <h1><a href="profile.html" style="color: white; text-decoration: none;">МОЙ ПРОФИЛЬ👤</a></h1>
+
+  </header>
+  <hr style="color:blue">
+
+  <div class="categories">
+  <h2>Разделы</h2>
+  <div class="category-buttons">
+    <a href="bmwmoto.html" class="btn">🏍️ Мото</a>
+    <a href="bmwzap.html" class="btn">🔧 Запчасти</a>
+    <a href="bmwaks.html" class="btn">🎒 Аксессуары</a>
+    <a href="bmwservic.html" class="btn">🛠️ Сервис</a>
+  </div>
+</div>
+
+<style>
+  .categories {
+    margin-top: 40px;
+    text-align: center;
+  }
+
+  .category-buttons .btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 24px;
+    background-color: #f1c40f;
+    color: #000;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+
+  .category-buttons .btn:hover {
+    background-color: #d4ac0d;
+  }
+  /* Сетка для нескольких фото */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.car {
+  text-decoration: none;
+  color: inherit;
+}
+
+.car-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #111;
+}
+
+.car-box img {
+  width: 100%;
+  display: block;
+  transition: 0.3s;
+}
+
+/* Выезжающее меню */
+.info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  overflow: hidden;
+  text-align: center;
+  transition: height 0.3s ease;
+  padding: 0 10px;
+}
+
+/* Кнопки */
+.info button {
+  margin: 8px 5px;
+  padding: 8px 15px;
+  border: none;
+  background: white;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.car-box:hover img {
+  transform: scale(1.07);
+}
+
+.car-box:hover .info {
+  height: 150px;
+  padding-top: 15px;
+}
+
+</style>
+
+
+<a href="bmwmoto.html">
+<img src="moto.png" alt="Bmw moto" width="100%" height="100%">
+</a>
+
+
+  <iframe 
+      width="560" 
+      height="315" 
+      src="https://youtu.be/5wC3q9CAGXk?si=tXxkwwpmPI396k3f" 
+      title="YouTube video player" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+  </iframe>
+<div class="cars-grid">
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW M5 F90 COMPETITION</h1>
+<img src="https://www.pngplay.com/wp-content/uploads/13/BMW-M5-PNG-Images-HD.png" alt="">
+<div class="info">
+<h3>BMW M5 F90 COMPETITION</h3>
+<p>Цена: $154,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW M4 COMPETITION</h1>
+<img src="https://www.dieseltuningbrisbane.com.au/wp-content/uploads/2025/01/2022-bmw-m4-coupe.png" alt="">
+<div class="info">
+<h3>BMW M4 COMPETITION</h3>
+<p>Цена: $99,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW M3</h1>
+<img src="https://png.klev.club/uploads/posts/2024-05/png-klev-club-09h9-p-bmw-png-15.png" alt="">
+<div class="info">
+<h3>BMW M3</h3>
+<p>Цена: $109,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW X6  COMPETITION</h1>
+<img src="https://image-server.autospot.ru/images/1/0/2/2/8/5/851/origin/851.png" alt="">
+<div class="info">
+<h3>BMW X6  COMPETITION</h3>
+<p>Цена: $112,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW i8</h1>
+<img src="https://www.pngplay.com/wp-content/uploads/13/2018-BMW-I8-Coupe-Download-Free-PNG.png" alt="">
+<div class="info">
+<h3>BMW i8</h3>
+<p>Цена: $89,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW E34</h1>
+<img src="https://www.autochehly.ru/assets/images/kuzova/bmw/5/e34.png" alt="">
+<div class="info">
+<h3>BMW E34</h3>
+<p>Цена: $28,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW E36</h1>
+<img src="https://tuning-baza.ua/image/catalog/BMW1/3%20Series%20E36/BMW-E36-PNG-HD-Quality.png" alt="">
+<div class="info">
+<h3>BMW E36</h3>
+<p>Цена: $29,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW X5</h1>
+<img src="https://prod.cosy.bmw.cloud/bmwweb/cosySec?COSY-EU-100-7331cqgv2Z7d%25i02uCaY3MuO2kOHUtWPfbYfQJsd10tLhu1XzWVo7puMLWFmdkAj5DOPcfV%25Z8XgY1nTNIowJ4HO3zkyXq%25sGM8snpq6v6ODubLz2aKqfko%25jmB2fJj5DOP5Eagd%25kcWExHWpbl8FO2k3Hy2o24L9GTQLXg7AF3D%25zhrLGwg6QuiVpRBhSU" alt="">
+<div class="info">
+<h3>BMW X5</h3>
+<p>Цена: $92,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+<a href="oplata.html" class="car">
+<div class="car-box">
+<h1>BMW X6 M</h1>
+<img src="https://pics.clipartpng.com/Metallic_Black_BMW_X6_2013_Car_PNG_Clipart-119.png" alt="">
+<div class="info">
+<h3>BMW X6 M</h3>
+<p>Цена: $95,000</p>
+<button>Подробнее</button>
+<button>Купить</button>
+</div>
+</div>
+</a>
+
+</div>
+
+  <footer>
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>BMW AUTOSALON KZ</h3>
+      <p>Официальный дилер BMW в Казахстане.  
+      Мы предлагаем лучшие автомобили премиум-класса и сервис мирового уровня.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Меню</h4>
+      <a href="srs1.html">🏠 Главная</a>
+      <a href="profile.html">👤 Мой профиль</a>
+      <a href="oplata.html">💳 Оплата</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Контакты</h4>
+      <p>📍 г. Алматы, ул. Сатпаев 22</p>
+      <p>📞 +7 (700) 123-45-67</p>
+      <p>✉️ info@bmw.kz</p>
+      <div class="socials">
+        <a href="#">📸 Instagram</a>
+        <a href="#">💬 Telegram</a>
+        <a href="#">🟢 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 ТОО «BMW AUTOSALON KZ». Все права защищены.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+

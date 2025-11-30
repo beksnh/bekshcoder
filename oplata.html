@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оплата — BMW AUTOSALON</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      color: yellow;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, select {
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    input:focus, select:focus {
+      box-shadow: 0 0 10px yellow;
+    }
+
+    button {
+      background-color: yellow;
+      color: black;
+      font-weight: bold;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ffd700;
+      transform: scale(1.05);
+    }
+
+    a {
+      color: yellow;
+      text-decoration: none;
+      margin-top: 20px;
+      display: inline-block;
+    }
+
+    a:hover {
+      color: #00bfff;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Оплата автомобиля BMW</h1>
+
+  <form>
+    <label>Выберите модель:</label>
+    <select required>
+      <option value="">-- Выберите --</option>
+      <option>BMW M5 F90 COMPETITION</option>
+      <option>BMW M4 COMPETITION</option>
+      <option>BMW M3</option>
+      <option>BMW X6 M</option>
+      <option>BMW i8</option>
+      <option>BMW M2</option>
+      <option>BMW E34</option>
+      <option>BMW E36</option>
+      <option>BMW E39</option>
+      <option>BMW X5</option>
+      <option>BMW X6 M</option>
+      <option>BMW X7</option>
+    </select>
+
+    <label>Имя и фамилия:</label>
+    <input type="text" placeholder="Введите имя" required>
+
+    <label>Номер телефона:</label>
+    <input type="tel" placeholder="+7 7__ ___ ____" required>
+
+    <label>Номер карты:</label>
+    <input type="text" maxlength="16" placeholder="0000 0000 0000 0000" required>
+
+    <label>Срок действия:</label>
+    <input type="month" required>
+
+    <label>CVC:</label>
+    <input type="password" maxlength="3" placeholder="***" required>
+
+    <button type="submit">Оплатить</button>
+  </form>
+
+  <a href="srs1.html">⬅ Назад на главную</a>
+</body>
+</html>
